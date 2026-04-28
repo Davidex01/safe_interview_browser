@@ -41,3 +41,16 @@
 *.dwo
 
 .idea
+
+node_modules/
+frontend/node_modules/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+.env
+backend/.env
+backend/tokenn.py
+backend/hr_users.db
